@@ -18,16 +18,44 @@ body {
     color: var(--primary-color);
 }
 
-header {
-    background-color: transparent;
-    color: var(--accent1-color);
-}
-
 header,
 main,
 footer {
     width: 840px;
     margin: 0 auto;
+}
+
+header {
+    background-color: transparent;
+    color: var(--accent1-color);
+    display: grid;
+    grid-template-columns: auto 1fr;
+    align-items: center;
+    gap: 1rem;
+}
+
+header img {
+    width: 80px;
+    height: auto;
+}
+
+nav ul.grid {
+    list-style: none;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+nav a {
+    text-decoration: none;
+}
+
+p,
+section,
+article {
+    margin: 16px;
+    padding: 8px;
 }
 
 h1,
@@ -36,23 +64,11 @@ h2 {
     color: var(--accent3-color);
 }
 
-nav,
-p,
-section,
-article {
-    margin: 16px;
-    padding: 8px;
-}
-
-.socialmedia a {
-    text-decoration: none;
-}
-
 .hero {
     position: relative;
 }
 
-.hero img {
+.hero > img {
     display: block;
     width: 100%;
     height: auto;
@@ -70,29 +86,73 @@ article {
     color: #fff;
 }
 
-.hero article img {
-    float: right;
-    width: 125px;
-    margin-left: 12px;
-}
-
 .hero article {
     position: absolute;
-    bottom: 290px;
+    bottom: 20px;
     left: 20px;
     right: 20px;
+    margin: 0;
     padding: 12px;
     opacity: 0.9;
     background-color: var(--accent3-color);
     color: #fff;
 }
 
-h2 {
-    color: var(--accent3-color);
+.hero article img {
+    float: right;
+    width: 125px;
+    height: auto;
+    margin-left: 12px;
+}
+
+section h2 {
     width: 100%;
     padding: 10px;
     text-align: center;
-    opacity: 0.7;
+    opacity: 0.9;
     background-color: var(--accent3-color);
     color: #fff;
+}
+
+.adventures {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 1rem;
+    margin-top: 12px;
+}
+
+.adventures figure {
+    margin: 0;
+}
+
+.adventures img {
+    width: 100%;
+    height: 100px;
+    object-fit: cover;
+    display: block;
+}
+
+.adventures figcaption {
+    margin-top: 6px;
+    text-align: center;
+    font-size: 0.9rem;
+}
+
+.socialmedia {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 1rem;
+    margin: 0;
+    padding: 0;
+}
+
+.socialmedia a {
+    text-decoration: none;
+}
+
+.socialmedia img {
+    width: 28px;
+    height: 28px;
+    display: block;
 }
