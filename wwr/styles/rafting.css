@@ -1,159 +1,112 @@
-:root {
-    --primary-color: black;
-    --accent1-color: royalblue;
-    --accent2-color: grey;
-    --accent3-color: green;
-    --heading-font: "Times New Roman", "Georgia", serif;
-    --body-font: Arial, Helvetica, sans-serif;
-}
-
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
-body {
-    font-family: var(--body-font);
-    color: var(--primary-color);
-}
-
-header,
-main,
-footer {
-    width: 840px;
-    margin: 0 auto;
-}
-
-header {
-    background-color: transparent;
-    color: var(--accent1-color);
+.contact-layout {
     display: grid;
-    grid-template-columns: auto 1fr;
-    align-items: center;
-    gap: 1rem;
-    border-bottom: 1px solid var(--accent2-color);
-}
-
-header img {
-    width: 80px;
-    height: auto;
-}
-
-nav ul.grid {
-    list-style: none;
-    display: flex;
-    justify-content: flex-end;
-    align-items: center;
+    grid-template-columns: 1fr 1fr;
     gap: 1.5rem;
-}
-
-nav a {
-    text-decoration: none;
-}
-
-p,
-section,
-article {
     margin: 16px;
+}
+
+.company-contact,
+.inquiry-section {
+    margin: 0;
     padding: 8px;
 }
 
-h1,
-h2 {
-    font-family: var(--heading-font);
-    color: var(--accent3-color);
+.contact-info {
+    margin: 12px 0;
 }
 
-.hero {
-    position: relative;
+.contact-info p {
+    margin: 6px 0;
+    padding: 0;
 }
 
-.hero > img {
+.company-contact a {
+    color: var(--accent1-color);
+    text-decoration: underline;
+}
+
+.map-frame iframe {
+    width: 100%;
+    height: 260px;
+    border: 2px solid var(--accent2-color);
     display: block;
-    width: 100%;
-    height: auto;
+    margin-top: 12px;
 }
 
-.hero h1 {
-    position: absolute;
-    top: 20px;
-    left: 0;
-    width: 100%;
-    padding: 16px;
-    text-align: center;
-    opacity: 0.85;
-    background-color: var(--accent3-color);
-    color: #fff;
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 12px;
 }
 
-.hero article {
-    position: absolute;
-    bottom: 20px;
-    left: 20px;
-    right: 20px;
+.form-row {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    border: none;
+    padding: 0;
     margin: 0;
-    padding: 12px;
-    opacity: 0.9;
-    background-color: var(--accent3-color);
-    color: #fff;
 }
 
-.hero article img {
-    float: right;
-    width: 125px;
-    height: auto;
-    margin-left: 12px;
+.form-row legend {
+    font-weight: bold;
+    margin-bottom: 4px;
 }
 
-section h2 {
+.option-label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: normal;
+}
+
+.contact-form input[type="text"],
+.contact-form input[type="email"],
+.contact-form textarea {
     width: 100%;
-    padding: 10px;
-    text-align: center;
-    opacity: 0.9;
-    background-color: var(--accent3-color);
-    color: #fff;
+    padding: 9px;
+    font-family: var(--body-font);
+    font-size: 0.95rem;
+    border: 1px solid var(--accent2-color);
 }
 
-.adventures {
+.submit-btn {
+    align-self: flex-start;
+    padding: 10px 18px;
+    background-color: var(--accent3-color);
+    color: #fff;
+    border: none;
+    font-family: var(--body-font);
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.submit-btn:hover {
+    background-color: var(--primary-color);
+}
+
+.staff-grid {
     display: grid;
-    grid-template-columns: repeat(5, 1fr);
+    grid-template-columns: repeat(3, 1fr);
     gap: 1rem;
     margin-top: 12px;
 }
 
-.adventures figure {
+.staff-grid figure {
     margin: 0;
 }
 
-.adventures img {
+.staff-grid img {
     width: 100%;
-    height: 100px;
+    height: 170px;
     object-fit: cover;
     display: block;
 }
 
-.adventures figcaption {
+.staff-grid figcaption {
     margin-top: 6px;
     text-align: center;
-    font-size: 0.9rem;
-}
-
-.socialmedia {
-    display: flex;
-    justify-content: flex-end;
-    align-items: center;
-    gap: 1rem;
-    margin: 0;
-    padding: 0;
-}
-
-.socialmedia a {
-    text-decoration: none;
-}
-
-.socialmedia img {
-    width: 28px;
-    height: 28px;
-    display: block;
+    font-size: 0.95rem;
 }

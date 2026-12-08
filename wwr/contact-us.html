@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Rapid Rush Rafting</title>
+    <meta name="description" content="Reach out to Rapid Rush Rafting for trip bookings, general questions, website feedback, location details, and team contacts.">
+    <meta name="author" content="Olumide Ogunyemi">
+    <link rel="stylesheet" href="styles/rafting.css">
+</head>
+
+<body>
+    <header>
+        <img src="images/rapids.jpeg" alt="Logo of Rafting Rapids">
+        <nav>
+            <ul class="grid">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="trips.html">Trips</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="contact-main">
+        <div class="contact-layout">
+            <section class="company-contact">
+                <h1>Contact Us</h1>
+                <p>Curious about our background? Check out our <a href="about.html">About Us</a> page.</p>
+                <div class="contact-info">
+                    <p><strong>Address:</strong> 420 River Canyon Road, Rapid City, CO 81201</p>
+                    <p><strong>Phone:</strong> (555) 234-5678 / (555) 234-5679</p>
+                    <p><strong>Email:</strong> info@rapidrushrafting.example</p>
+                </div>
+                <div class="map-frame">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d12000!2d-105.2705!3d40.0150!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sen!2sus!4v1700000000000" width="400" height="260" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Map of Rapid Rush Rafting location"></iframe>
+                </div>
+            </section>
+
+            <section class="inquiry-section">
+                <h2>Send Us a Message</h2>
+                <form action="#" method="post" class="contact-form">
+                    <div class="form-row">
+                        <label for="full-name">Name</label>
+                        <input type="text" id="full-name" name="full_name" required>
+                    </div>
+
+                    <div class="form-row">
+                        <label for="email-address">Email</label>
+                        <input type="email" id="email-address" name="email_address" required>
+                    </div>
+
+                    <fieldset class="form-row">
+                        <legend>Purpose of the Message</legend>
+                        <label class="option-label">
+                            <input type="radio" name="purpose" value="general-inquiry" required>
+                            General Inquiry
+                        </label>
+                        <label class="option-label">
+                            <input type="radio" name="purpose" value="reservation-question">
+                            Reservation Question
+                        </label>
+                        <label class="option-label">
+                            <input type="radio" name="purpose" value="website-suggestion">
+                            Website Suggestion
+                        </label>
+                    </fieldset>
+
+                    <div class="form-row">
+                        <label for="message-box">Message</label>
+                        <textarea id="message-box" name="message_box" rows="5" required></textarea>
+                    </div>
+
+                    <div class="form-row">
+                        <label class="option-label" for="newsletter-opt-in">
+                            <input type="checkbox" id="newsletter-opt-in" name="newsletter_opt_in" value="yes">
+                            Please subscribe me to the monthly newsletter
+                        </label>
+                    </div>
+
+                    <button type="submit" class="submit-btn">Send Message</button>
+                </form>
+            </section>
+        </div>
+
+        <section class="staff-section">
+            <h2>Meet Our Team</h2>
+            <div class="staff-grid">
+                <figure>
+                    <img src="images/adventure1.jpg" alt="Alex Rivera, Lead River Guide">
+                    <figcaption>Alex Rivera — Lead River Guide</figcaption>
+                </figure>
+                <figure>
+                    <img src="images/adventure2.jpg" alt="Jordan Taylor, Safety Coordinator">
+                    <figcaption>Jordan Taylor — Safety Coordinator</figcaption>
+                </figure>
+                <figure>
+                    <img src="images/adventure3.jpg" alt="Morgan Brooks, Operations Manager">
+                    <figcaption>Morgan Brooks — Operations Manager</figcaption>
+                </figure>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>©️ 2026 💦 Rapid Rush 💦 Olumide Ogunyemi.</p>
+        <nav class="socialmedia">
+            <a href="https://instagram.com">
+                <img src="https://byui-cse.github.io/wdd130-ww-course/resources/images/icons/instagram.svg" width="100" alt="Instagram">
+            </a>
+            <a href="https://youtube.com">
+                <img src="https://byui-cse.github.io/wdd130-ww-course/resources/images/icons/youtube.svg" width="100" alt="YouTube">
+            </a>
+            <a href="https://facebook.com">
+                <img src="https://byui-cse.github.io/wdd130-ww-course/resources/images/icons/facebook-square.svg" width="100" alt="Facebook">
+            </a>
+        </nav>
+    </footer>
+</body>
+
+</html>
