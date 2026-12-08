@@ -1,112 +1,117 @@
-.contact-layout {
+/* Hero with absolute-positioned heading */
+.hero-banner {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+}
+
+.hero-banner img {
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+    display: block;
+}
+
+.hero-banner h1 {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 90%;
+    max-width: 720px;
+    margin: 0;
+    padding: 16px 24px;
+    text-align: center;
+    color: #fff;
+    background-color: rgba(0, 0, 0, 0.65);
+}
+
+/* Home CTA & Newsletter Grid */
+.cta-newsletter-grid {
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 1.5rem;
-    margin: 16px;
+    margin: 24px 16px;
 }
 
-.company-contact,
-.inquiry-section {
-    margin: 0;
-    padding: 8px;
+.cta-card,
+.newsletter-card {
+    padding: 20px;
+    border: 1px solid var(--accent2-color);
 }
 
-.contact-info {
-    margin: 12px 0;
-}
-
-.contact-info p {
-    margin: 6px 0;
-    padding: 0;
-}
-
-.company-contact a {
-    color: var(--accent1-color);
-    text-decoration: underline;
-}
-
-.map-frame iframe {
-    width: 100%;
-    height: 260px;
-    border: 2px solid var(--accent2-color);
-    display: block;
+.cta-link {
+    display: inline-block;
     margin-top: 12px;
+    padding: 10px 18px;
+    background-color: var(--accent1-color);
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
 }
 
-.contact-form {
+.newsletter-form {
     display: flex;
     flex-direction: column;
     gap: 12px;
     margin-top: 12px;
 }
 
-.form-row {
-    display: flex;
-    flex-direction: column;
-    gap: 6px;
-    border: none;
-    padding: 0;
-    margin: 0;
+/* Home Offerings Grid */
+.offerings-section {
+    margin: 24px 16px;
 }
 
-.form-row legend {
-    font-weight: bold;
-    margin-bottom: 4px;
-}
-
-.option-label {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    font-weight: normal;
-}
-
-.contact-form input[type="text"],
-.contact-form input[type="email"],
-.contact-form textarea {
-    width: 100%;
-    padding: 9px;
-    font-family: var(--body-font);
-    font-size: 0.95rem;
-    border: 1px solid var(--accent2-color);
-}
-
-.submit-btn {
-    align-self: flex-start;
-    padding: 10px 18px;
-    background-color: var(--accent3-color);
-    color: #fff;
-    border: none;
-    font-family: var(--body-font);
-    font-size: 1rem;
-    font-weight: bold;
-    cursor: pointer;
-}
-
-.submit-btn:hover {
-    background-color: var(--primary-color);
-}
-
-.staff-grid {
+.offerings-grid {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 1rem;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
     margin-top: 12px;
 }
 
-.staff-grid figure {
-    margin: 0;
-}
-
-.staff-grid img {
+.offering-card img {
     width: 100%;
-    height: 170px;
+    height: 220px;
     object-fit: cover;
     display: block;
 }
 
-.staff-grid figcaption {
-    margin-top: 6px;
-    text-align: center;
-    font-size: 0.95rem;
+/* Trips Page Grid & Table */
+.trips-main {
+    margin: 24px 16px;
+}
+
+.trips-intro {
+    margin-bottom: 24px;
+}
+
+.trips-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+    margin-bottom: 28px;
+}
+
+.trip-card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    display: block;
+}
+
+.trips-table-section {
+    overflow-x: auto;
+}
+
+.trips-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 12px;
+}
+
+.trips-table th,
+.trips-table td {
+    padding: 10px 12px;
+    border: 1px solid var(--accent2-color);
+    text-align: left;
 }
