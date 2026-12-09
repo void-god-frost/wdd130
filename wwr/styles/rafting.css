@@ -1,3 +1,11 @@
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
 :root {
     --primary-color: #1b4965;
     --secondary-color: #5fa8d3;
@@ -8,12 +16,7 @@
     --body-font: Arial, Helvetica, sans-serif;
 }
 
-* {
-    box-sizing: border-box;
-}
-
 body {
-    margin: 0;
     font-family: var(--body-font);
     color: #111827;
     background-color: #ffffff;
@@ -33,8 +36,9 @@ header {
     align-items: center;
     gap: 16px;
     padding: 12px 20px;
-    background-color: var(--primary-color, #1b4965);
+    background-color: var(--primary-color);
     color: #ffffff;
+    border-bottom: 3px solid var(--secondary-color);
 }
 
 header img {
@@ -45,8 +49,6 @@ header img {
 
 nav ul.grid {
     list-style: none;
-    margin: 0;
-    padding: 0;
     display: grid;
     grid-template-columns: repeat(4, auto);
     justify-content: end;
@@ -72,12 +74,9 @@ footer {
     gap: 12px;
     padding: 16px 20px;
     margin-top: 32px;
-    background-color: var(--primary-color, #1b4965);
+    background-color: var(--primary-color);
     color: #ffffff;
-}
-
-footer p {
-    margin: 0;
+    border-top: 3px solid var(--secondary-color);
 }
 
 .socialmedia {
@@ -96,24 +95,24 @@ footer p {
 .hero {
     position: relative;
     width: 100%;
+    min-height: 460px;
     overflow: hidden;
 }
 
 .hero > img {
     width: 100%;
-    height: 400px;
+    height: 460px;
     object-fit: cover;
     display: block;
 }
 
 .hero h1 {
     position: absolute;
-    top: 24px;
+    top: 20px;
     left: 50%;
     transform: translateX(-50%);
     width: 90%;
     max-width: 720px;
-    margin: 0;
     padding: 12px 18px;
     text-align: center;
     color: #ffffff;
@@ -121,17 +120,20 @@ footer p {
 }
 
 .hero article {
-    position: relative;
-    margin: 16px;
+    position: absolute;
+    left: 20px;
+    right: 20px;
+    bottom: 20px;
     padding: 16px;
     background-color: #f8fafc;
-    border: 1px solid var(--accent2-color, #2b2d42);
+    border: 2px solid var(--accent2-color);
+    overflow: hidden;
 }
 
 .hero article img {
     float: right;
-    margin: 0 0 10px 16px;
-    max-width: 220px;
+    margin: 0 0 8px 16px;
+    max-width: 180px;
     height: auto;
 }
 
@@ -139,15 +141,15 @@ main > section {
     margin: 24px 16px;
 }
 
+main > section p {
+    margin-top: 8px;
+}
+
 .adventures {
     display: grid;
     grid-template-columns: repeat(5, 1fr);
     gap: 12px;
     margin-top: 12px;
-}
-
-.adventures figure {
-    margin: 0;
 }
 
 .adventures img {
@@ -173,8 +175,7 @@ main > section {
 
 .company-contact,
 .inquiry-section {
-    margin: 0;
-    padding: 8px;
+    padding: 12px;
 }
 
 .contact-info {
@@ -183,11 +184,10 @@ main > section {
 
 .contact-info p {
     margin: 6px 0;
-    padding: 0;
 }
 
 .company-contact a {
-    color: var(--accent1-color, #144552);
+    color: var(--accent1-color);
     text-decoration: underline;
     font-weight: bold;
 }
@@ -195,7 +195,7 @@ main > section {
 .map-frame iframe {
     width: 100%;
     height: 260px;
-    border: 2px solid var(--accent2-color, #2b2d42);
+    border: 2px solid var(--accent2-color);
     display: block;
     margin-top: 12px;
 }
@@ -213,8 +213,6 @@ main > section {
     flex-direction: column;
     gap: 6px;
     border: none;
-    padding: 0;
-    margin: 0;
 }
 
 .form-row legend {
@@ -238,13 +236,13 @@ main > section {
     padding: 9px;
     font-family: var(--body-font);
     font-size: 0.95rem;
-    border: 1px solid var(--accent2-color, #2b2d42);
+    border: 1px solid var(--accent2-color);
 }
 
 .submit-btn {
     align-self: flex-start;
     padding: 10px 18px;
-    background-color: var(--accent3-color, #1d3557);
+    background-color: var(--accent3-color);
     color: #ffffff;
     border: none;
     font-family: var(--body-font);
@@ -254,7 +252,7 @@ main > section {
 }
 
 .submit-btn:hover {
-    background-color: var(--primary-color, #1b4965);
+    background-color: var(--primary-color);
 }
 
 .staff-grid {
@@ -262,10 +260,6 @@ main > section {
     grid-template-columns: repeat(3, 1fr);
     gap: 1rem;
     margin-top: 12px;
-}
-
-.staff-grid figure {
-    margin: 0;
 }
 
 .staff-grid img {
@@ -302,7 +296,6 @@ main > section {
     transform: translate(-50%, -50%);
     width: 90%;
     max-width: 720px;
-    margin: 0;
     padding: 16px 24px;
     text-align: center;
     color: #ffffff;
@@ -319,21 +312,63 @@ main > section {
 .cta-card,
 .newsletter-card {
     padding: 20px;
-    border: 1px solid var(--accent2-color, #2b2d42);
+    border: 1px solid var(--accent2-color);
+}
+
+.cta-card p,
+.newsletter-card p {
+    margin-top: 8px;
 }
 
 .cta-link {
     display: inline-block;
     margin-top: 12px;
     padding: 10px 18px;
-    background-color: var(--accent1-color, #144552);
+    background-color: var(--accent1-color);
     color: #ffffff;
     text-decoration: none;
     font-weight: bold;
 }
 
 .cta-link:hover {
-    background-color: var(--primary-color, #1b4965);
+    background-color: var(--primary-color);
+}
+
+/* Trips Page (trips.html) Styles */
+.trips-main {
+    margin: 24px 16px;
+}
+
+.trips-intro {
+    margin-bottom: 24px;
+}
+
+.trips-intro p {
+    margin-top: 8px;
+}
+
+.trips-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+    margin-bottom: 28px;
+}
+
+.trip-card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    display: block;
+}
+
+.trip-card h2,
+.offering-card h3 {
+    margin-top: 10px;
+}
+
+.trip-card p,
+.offering-card p {
+    margin-top: 6px;
 }
 
 .offerings-section {
@@ -354,29 +389,6 @@ main > section {
     display: block;
 }
 
-/* Trips Page (trips.html) Styles */
-.trips-main {
-    margin: 24px 16px;
-}
-
-.trips-intro {
-    margin-bottom: 24px;
-}
-
-.trips-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 1.5rem;
-    margin-bottom: 28px;
-}
-
-.trip-card img {
-    width: 100%;
-    height: 190px;
-    object-fit: cover;
-    display: block;
-}
-
 .trips-table-section {
     overflow-x: auto;
 }
@@ -390,6 +402,6 @@ main > section {
 .trips-table th,
 .trips-table td {
     padding: 10px 12px;
-    border: 1px solid var(--accent2-color, #2b2d42);
+    border: 1px solid var(--accent2-color);
     text-align: left;
 }
