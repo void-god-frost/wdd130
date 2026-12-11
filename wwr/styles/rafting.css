@@ -47,11 +47,17 @@ header img {
     display: block;
 }
 
+header nav {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+
 nav ul.grid {
     list-style: none;
-    display: grid;
-    grid-template-columns: repeat(4, auto);
-    justify-content: end;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-end;
     gap: 20px;
 }
 
